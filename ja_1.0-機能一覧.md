@@ -26,9 +26,7 @@
 
 ## 全て既読にするボタン付ける
 
-| 従来のUI | ベータ版UI |
-| --- | --- |
-| [![https://gyazo.com/00a2ffc8f37d595ec2899275c40588cf](https://i.gyazo.com/00a2ffc8f37d595ec2899275c40588cf.gif)](https://gyazo.com/00a2ffc8f37d595ec2899275c40588cf) | [![https://gyazo.com/5925496f52e6e8a79fc13157d0252af2](https://i.gyazo.com/5925496f52e6e8a79fc13157d0252af2.gif)](https://gyazo.com/5925496f52e6e8a79fc13157d0252af2) |
+ [![https://gyazo.com/5925496f52e6e8a79fc13157d0252af2](https://i.gyazo.com/5925496f52e6e8a79fc13157d0252af2.gif)](https://gyazo.com/5925496f52e6e8a79fc13157d0252af2)
 
 ## タグを簡単に作る `:info + enter`
 
