@@ -18,7 +18,7 @@
 
 ## 全員toを短縮形で使えるようにする `@@ + enter`
 
-<img src="https://i.gyazo.com/a9020581a57dc076ea2c15884c35bfdc.gif">
+[![https://gyazo.com/8294d9f5c481d6a6d34e47e95df1f48b](https://i.gyazo.com/8294d9f5c481d6a6d34e47e95df1f48b.gif)](https://gyazo.com/8294d9f5c481d6a6d34e47e95df1f48b)
 
 ## toListを開く `:to + enter`
 
